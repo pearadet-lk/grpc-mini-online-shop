@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option csharp_namespace = "Inventory";
+
+package inventory;
+
+service InventoryGrpc {
+  rpc CheckStock (CheckStockRequest) returns (CheckStockResponse);
+}
+
+message CheckStockRequest {
+  string product_id = 1;
+  int32 quantity = 2;
+}
+
+message CheckStockResponse {
+  bool is_available = 1;
+  string message = 2;
+}

@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option csharp_namespace = "Payment";
+
+package payment;
+
+service PaymentGrpc {
+  rpc Charge (ChargeRequest) returns (ChargeResponse);
+}
+
+message ChargeRequest {
+  string order_id = 1;
+  string user_id = 2;
+  double amount = 3;
+}
+
+message ChargeResponse {
+  bool is_success = 1;
+  string transaction_id = 2;
+  string message = 3;
+}

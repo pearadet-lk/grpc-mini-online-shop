@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "Notification";
+
+package notification;
+
+service NotificationGrpc {
+  rpc SendOrderNotification (OrderNotificationRequest) returns (OrderNotificationResponse);
+}
+
+message OrderNotificationRequest {
+  string order_id = 1;
+  string user_id = 2;
+  string email = 3;
+  string message = 4;
+}
+
+message OrderNotificationResponse {
+  bool sent = 1;
+}

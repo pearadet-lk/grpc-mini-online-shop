@@ -1,0 +1,12 @@
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\bin\Debug\net10.0\Shared.Contracts.deps.json
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\bin\Debug\net10.0\Shared.Contracts.dll
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\bin\Debug\net10.0\Shared.Contracts.pdb
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\Shared.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\Shared.Contracts.AssemblyInfoInputs.cache
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\Shared.Contracts.AssemblyInfo.cs
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\Shared.Contracts.csproj.CoreCompileInputs.cache
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\Shared.Contracts.sourcelink.json
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\Shared.Contracts.dll
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\refint\Shared.Contracts.dll
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\Shared.Contracts.pdb
+D:\MyGitHubProject\grpc-mini-online-shop\Shared.Contracts\obj\Debug\net10.0\ref\Shared.Contracts.dll

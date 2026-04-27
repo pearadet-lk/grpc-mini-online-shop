@@ -1,0 +1,2 @@
+obj\Debug\net10.0/Notification.cs \
+obj\Debug\net10.0/NotificationGrpc.cs: ../Shared.Contracts/Protos/notification.proto

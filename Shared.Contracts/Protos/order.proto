@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+option csharp_namespace = "Order";
+
+package order;
+
+service OrderGrpc {
+  rpc PlaceOrder (PlaceOrderRequest) returns (PlaceOrderResponse);
+}
+
+message PlaceOrderRequest {
+  string user_id = 1;
+  string email = 2;
+  repeated OrderItemInput items = 3;
+}
+
+message OrderItemInput {
+  string product_id = 1;
+  string name = 2;
+  int32 quantity = 3;
+  double unit_price = 4;
+}
+
+message PlaceOrderResponse {
+  string order_id = 1;
+  string status = 2;
+  double total_amount = 3;
+  string message = 4;
+}
